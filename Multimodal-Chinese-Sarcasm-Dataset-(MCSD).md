@@ -5,23 +5,10 @@ We introduce the MCSD dataset, a well-curated collection of annotated stand-up c
 
 ## Dataset Overview 🧐
 
-The **Multimodal Chinese Sarcasm Dataset (MCSD 1.0)** contains:
+The dataset contains:
 - **10.57 hours** ⏳ of stand-up comedy videos in Mandarin Chinese 🇨🇳🗣️.
 - Multimodal data 🎥, including: **video**🎬, **audio** 🔊, and **text✏️** and the aligned transcriptions.
 - A balanced set of **sarcasm and non-sarcasm** instances.
-
-### Key Features:
-- **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm. See the example below:
-
-![Example of multimodal saracsam ](https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png) 
-
-- **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. See the example below:
-
-![Example of context dependency](https://github.com/x-y-g/MCSD/blob/main/context.png)
-
-- **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles. The example below shows the top 20 speakers.
-
-![Speaker distribution](https://github.com/x-y-g/MCSD/blob/main/speakers.png)
 
 ### Data statistics 📊
 
@@ -35,6 +22,22 @@ The **Multimodal Chinese Sarcasm Dataset (MCSD 1.0)** contains:
 | **No. of sarcasm**       | 1350         |
 | **No. of non-sarcasm**   | 1355         |
  
+
+### Key Features:
+- **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm. See the example below:
+
+<img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png" alt="Example of multimodal sarcasm" width="300" height="200"/>
+
+
+- **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. See the example below:
+
+![Example of context dependency](https://github.com/x-y-g/MCSD/blob/main/context.png)
+
+
+- **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles. The example below shows the top 20 speakers.
+
+![Speaker distribution](https://github.com/x-y-g/MCSD/blob/main/speakers.png)
+
 
 ## Data Curation Pipeline 🛠️
 
