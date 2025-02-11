@@ -6,7 +6,7 @@ We introduce the MCSD dataset, a well-curated collection of annotated stand-up c
 
 
 
-## Dataset Overview 🧐
+## 1. Dataset Overview 🧐
 
 The dataset contains:
 - **10.57 hours** ⏳ of stand-up comedy videos in Mandarin Chinese 🇨🇳🗣️.
@@ -14,7 +14,7 @@ The dataset contains:
 - A balanced set of **sarcasm and non-sarcasm** instances.
 
 
-### Data statistics 📊
+### 1.1 Data statistics 📊
 
 
 | Metric                  | Value        |
@@ -27,7 +27,7 @@ The dataset contains:
 | **No. of non-sarcasm**   | 1355         |
  
 
-### Key Features:
+### 1.2 Key Features:
 
 - **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm. See the example below:
 
@@ -44,17 +44,17 @@ The dataset contains:
 <img src="https://github.com/x-y-g/MCSD/blob/main/speakers.png" alt="Speaker distribution" width="320" height="250"/>
 
 
-## Data Curation Pipeline 🛠️
+## 2. Data Curation Pipeline 🛠️
 
 The creation of **MCSD 1.0** involved the following stages:
-- **[[Data collection]]**
-- **[[Annotation guidelines]]**
-- **[[Annotation strategy]]**
-- **[[Re-annotation instructions]]**
+- **2.1 [[Data collection]]**
+- **2.2 [[Annotation guidelines]]**
+- **2.3 [[Annotation strategy]]**
+- **2.4 [[Re-annotation instructions]]**
 
 
 
-## Ethical Considerations 🤝
+## 3. Ethical Considerations 🤝
 
 Ensuring ethical practices in data collection, annotation, and usage is crucial for our dataset. The following ethical guidelines were observed during the creation of this dataset:
 
