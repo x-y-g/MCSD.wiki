@@ -46,10 +46,10 @@ The dataset contains:
 ## Data Curation Pipeline 🛠️
 
 The creation of **MCSD 1.0** involved the following stages:
-- **[Data Collection](#data-collection)**: A brief overview of the data collection process.
-- **[Annotation Guidelines](#annotation-guidelines)**: How the data was annotated for sarcasm recognition.
-- **[Annotation Tools and Strategy](#annotation-tools-and-strategy)**: The tools and strategies used to label data.
-- **[Re-annotation Instructions](#re-annotation-instructions)**: How the data was re-annotated for quality control.
+- **[[Data collection]]**
+- **[[Annotation guidelines]]**
+- **[[Annotation strategy]]**
+- **[[Re-annotation instructions]]**
 
 
 
