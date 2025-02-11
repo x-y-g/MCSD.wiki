@@ -14,7 +14,7 @@ The dataset contains:
 - A balanced set of **sarcasm and non-sarcasm** instances.
 
 
-### 1.1 Data statistics 📊
+### 1.1 Data statistics 
 
 
 | Metric                  | Value        |
