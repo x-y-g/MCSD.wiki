@@ -32,7 +32,7 @@ The dataset contains:
 - **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm. See the example below:
 
 <img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png" alt="Example of multimodal sarcasm" width="350" height="200"/>
-[[253.mp4|thumb]]
+[[253.mp4|https://github.com/x-y-g/MCSD/blob/main/253.mp4]]
 
 - **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. See the example below:
 
