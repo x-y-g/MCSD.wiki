@@ -26,18 +26,18 @@ The dataset contains:
 ### Key Features:
 - **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm. See the example below:
 
-<img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png" alt="Example of multimodal sarcasm" width="300" height="200"/>
+<img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png" alt="Example of multimodal sarcasm" width="300" height="300"/>
 
 
 - **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. See the example below:
 
 ![Example of context dependency](https://github.com/x-y-g/MCSD/blob/main/context.png)
+<img src="https://github.com/x-y-g/MCSD/blob/main/context.png" alt="Example of context dependency" width="300" height="400"/>
 
 
 - **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles. The example below shows the top 20 speakers.
 
-![Speaker distribution](https://github.com/x-y-g/MCSD/blob/main/speakers.png)
-
+<img src="https://github.com/x-y-g/MCSD/blob/main/speakers.png" alt="Speaker distribution" width="400" height="400"/>
 
 ## Data Curation Pipeline 🛠️
 
