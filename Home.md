@@ -47,10 +47,10 @@ The dataset contains:
 ## 2. Data Curation Pipeline 🛠️
 
 The creation of **MCSD 1.0** involved the following stages:
-- **2.1 [[Data collection]]**
-- **2.2 [[Annotation guidelines]]**
-- **2.3 [[Annotation strategy]]**
-- **2.4 [[Re-annotation instructions]]**
+- ### **2.1 [[Data collection]]**
+- ### **2.2 [[Annotation guidelines]]**
+- ### **2.3 [[Annotation strategy]]**
+- ### **2.4 [[Re-annotation instructions]]**
 
 
 
