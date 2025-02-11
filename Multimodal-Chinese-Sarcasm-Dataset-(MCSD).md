@@ -63,7 +63,9 @@ Ensuring ethical practices in data collection, annotation, and usage is crucial 
 
 - **Ethical approval**: The research and dataset creation process have been reviewed and approved by an ethical committee to ensure compliance with established ethical regulations in EU.
 
-This section aims to promote transparency and ensure that ethical standards are upheld when working with the MCSD 1.0 dataset.
+
+***
+
 
 
 
