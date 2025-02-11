@@ -32,7 +32,7 @@ The dataset contains:
 - **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm. See the example below:
 
 <video controls>
-  <source src="https://github.com/x-y-g/MCSD/blob/main/253.mp4" type="video/mp4">
+  <source src="https://github.com/x-y-g/MCSD/blob/main/253.mp4" type="mp4">
 </video>
 
 <img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png" alt="Example of multimodal sarcasm" width="350" height="200"/>
