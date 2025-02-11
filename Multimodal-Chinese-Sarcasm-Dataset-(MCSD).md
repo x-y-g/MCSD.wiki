@@ -3,7 +3,7 @@
 We introduce the MCSD dataset, a well-curated collection of annotated stand-up comedy videos. We propose a framework that balances sarcasm’s inherent ambiguity with interpretative diversity, implementing a sarcasm-first approach and subset re-annotation to streamline the process. We standardize the collection and annotation pipeline to ensure reproducibility and support high-quality dataset creation.🤖💡
 
 
-***
+
 
 ## Dataset Overview 🧐
 
