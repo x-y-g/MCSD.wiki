@@ -1,7 +1,7 @@
 
 # Multimodal Chinese Sarcasm Dataset (MCSD 1.0) 😜
 
-We introduce the MCSD dataset, a well-curated collection of annotated stand-up comedy videos. We use a framework that balances sarcasm’s inherent ambiguity with interpretative diversity, implementing a sarcasm-first approach and subset re-annotation to streamline the process. Below, you can find our standardized method to replicate the dataset curation.🤖💡
+We introduce the MCSD dataset, a well-curated collection of annotated stand-up comedy videos. We use a framework that balances sarcasm’s inherent ambiguity with interpretative diversity, implementing a sarcasm-first approach and subset re-annotation to streamline the process. Our standardized method can be used replicate the dataset curation in other languages.🤖💡
 
 You can download the full dataset by filling in the [Google form ](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing),(we will reply you within 1 working day). 
 
@@ -48,13 +48,13 @@ The dataset contains:
 
 The creation of **MCSD 1.0** involved the following stages:
 - ### **2.1 [[Data collection]]** 
-[download English] [download Chinese]
+[download English](https://github.com/x-y-g/MCSD/blob/main/data_collection_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/data_collection_CN.pdf)
 
 - ### **2.2 [[Annotation guidelines]]**  
-[download English] [download Chinese]
+[download English](https://github.com/x-y-g/MCSD/blob/main/annotation_guideline_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/annotation_guidlines_CN.pdf)
 
 - ### **2.3 [[Re-annotation instructions]]**  
-[download English] [download Chinese]
+[download English](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_CN.pdf)
 
 
 
