@@ -50,10 +50,9 @@ The creation of **MCSD 1.0** involved the following stages:
 - ### **2.1 [[Data collection]]**
 - ### **2.2 [[Annotation guidelines]]**
 - ### **2.3 [[Re-annotation instructions]]**
-
 graph TD;
-    A[2.1 Data Collection] --> B[2.2 Annotation Guidelines]
-    B --> C[2.3 Re-Annotation Instructions]
+    A[Start: Re-Annotation Process] -->|Step 1| B[Revisit Sarcasm Definition (<5 min)]
+    B -->|Step 2| C[Re-Annotate Batch 1 (66 Utterances) (<15 min)]
 
 
 ## 3. Ethical Considerations 🤝
