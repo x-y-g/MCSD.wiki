@@ -1,49 +1,53 @@
-## 准备工作
+# Annotator Guidelines for Dataset Annotation
 
-### a. 对于标注员1
-- info_batch1_sampled（用于原始确定性标注）
-- info_batch2_sampled（用于重新标注）
-- info_batch3_sampled（用于重新标注）
+## a. For Annotator 1
+- **batch1_sampled** (for the purpose of original certainty annotation)
+- **batch2_sampled** (for the purpose of re-annotation)
+- **batch3_sampled** (for the purpose of re-annotation)
 
-### b. 对于标注员2
-- info_batch1_sampled（用于重新标注）
-- info_batch2_sampled（用于原始确定性标注）
-- info_batch3_sampled（用于重新标注）
+## b. For Annotator 2
+- **batch1_sampled** (for the purpose of re-annotation)
+- **batch2_sampled** (for the purpose of original certainty annotation)
+- **batch3_sampled** (for the purpose of re-annotation)
 
-### c. 对于标注员3
-- info_batch1_sampled（用于重新标注）
-- info_batch2_sampled（用于重新标注）
-- info_batch3_sampled（用于原始确定性标注）
+## c. For Annotator 3
+- **batch1_sampled** (for the purpose of re-annotation)
+- **batch2_sampled** (for the purpose of re-annotation)
+- **batch3_sampled** (for the purpose of original certainty annotation)
 
-## 步骤1: 重新审视讽刺的定义（红色部分）
-(<5分钟)
+## Step 1: Revisit the Definition of Sarcasm
+- **File:** data_collection  
+- **Duration:** <5 minutes
 
-## 步骤2: 重新标注batch1_sampled（66个话语）
-(<15分钟)
+## Step 2: Re-annotate batch1_sampled (66 utterances)
+- **Duration:** <15 minutes
+- **Instructions:**
+    - Annotators open `batch1_sampled_a*` in their folder. They are granted access to batch 1 videos.
+    - Everyone goes through videos in **batch1 videos** according to the ID number listed on the annotation sheet.
+    - After watching each video:
+        1. Give a label ("s" or "ns") in the "label" column.
+        2. Give a certainty score to the utterances labeled as "s".
+        3. Label the unclear ones as "a" (for ambiguous).
+    - After annotation, resolve the "a" label through a discussion session (either agree on a majority vote or dispose of it).
 
-### 操作步骤
-1. 标注员打开“info_batch1_sampled_a*”文件夹中的文件，获取batch 1视频的访问权限。
-2. 每位标注员根据标注表上列出的ID编号逐个观看“batch1视频”。
-3. 观看完每个视频后，在“标签”栏中给出标签（“s”或“ns”），并对标记为“s”的话语给出确定性分数。
-4. 对于不确定的标记为“a”（表示模糊）。
-5. 标注结束后，通过讨论会解决“a”标签（可以通过多数票达成一致或直接丢弃）。
+## Step 3: Re-annotate batch2_sampled (116 utterances)
+- **Duration:** <20 minutes
+- **Instructions:**
+    - Annotators open `batch2_sampled_a*` in their folder. They are granted access to batch 2 videos.
+    - Everyone goes through videos in **batch 2 videos** according to the ID number listed on the assigned annotation sheet.
+    - After watching each video:
+        1. Give a label ("s" or "ns") in the "label" column.
+        2. Give a certainty score to the utterances labeled as "s".
+        3. Label the unclear ones as "a" (for ambiguous).
+    - After annotation, resolve the "a" label through a discussion session (either agree on a majority vote or dispose of it).
 
-## 步骤3: 重新标注batch2_sampled（116个话语）
-(<20分钟)
-
-### 操作步骤
-1. 标注员打开“info_batch2_sampled_a*”文件夹中的文件，获取batch 2视频的访问权限。
-2. 每位标注员根据指定标注表上的ID编号逐个观看“batch2视频”。
-3. 观看完每个视频后，在“标签”栏中给出标签（“s”或“ns”），并对标记为“s”的话语给出确定性分数。
-4. 对于不确定的标记为“a”（表示模糊）。
-5. 标注结束后，通过讨论会解决“a”标签（可以通过多数票达成一致或直接丢弃）。
-
-## 步骤4: 重新标注batch3_sampled（130个话语）
-(<30分钟)
-
-### 操作步骤
-1. 标注员打开“info_batch3_sampled_a*”文件夹中的文件，获取batch 3视频的访问权限。
-2. 每位标注员根据指定标注表上的ID编号逐个观看“batch3视频”。
-3. 观看完每个视频后，在“标签”栏中给出标签（“s”或“ns”），并对标记为“s”的话语给出确定性分数。
-4. 对于不确定的标记为“a”（表示模糊）。
-5. 标注结束后，通过讨论会解决“a”标签（可以通过多数票达成一致或直接丢弃）。
+## Step 4: Re-annotate batch3_sampled (130 utterances)
+- **Duration:** <30 minutes
+- **Instructions:**
+    - Annotators open `batch3_sampled_a*` in their folder. They are granted access to batch 3 videos.
+    - Everyone goes through videos in **batch 3 videos** according to the ID number listed on the assigned annotation sheet.
+    - After watching each video:
+        1. Give a label ("s" or "ns") in the "label" column.
+        2. Give a certainty score to the utterances labeled as "s".
+        3. Label the unclear ones as "a" (for ambiguous).
+    - After annotation, resolve the "a" label through a discussion session (either agree on a majority vote or dispose of it).
