@@ -3,8 +3,7 @@
 
 We introduce the MCSD dataset, a well-curated collection of annotated stand-up comedy videos. We use a framework that balances sarcasm’s inherent ambiguity with interpretative diversity, implementing a sarcasm-first approach and subset re-annotation to streamline the process. Our standardized method can be used replicate the dataset curation in other languages.🤖💡
 
-You can download the full dataset by filling in the [Google form ](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing),(we will reply you within 1 working day). 
-
+You can download the full dataset by filling in the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing),(under review). 
 
 ## 1. Dataset Overview 🧐
 
@@ -68,7 +67,7 @@ Ensuring ethical practices in data collection, annotation, and usage is crucial 
 
 - **Fair use**: To ensure compliance with fair use guidelines for YouTube data in research, we utilized the YouTube Data API ( https://developers.google.com/youtube/v3/getting-started/?target=_blank) to access the videos.
 
-- **Ethical approval**: The research and dataset creation process have been reviewed and approved by an ethical committee to ensure compliance with established ethical regulations.
+- **Ethical approval**: The research and dataset creation process have been reviewed and approved by the institution ethical committee to ensure compliance with established ethical regulations.
 
 
 ## 4. License 
