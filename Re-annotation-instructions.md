@@ -21,8 +21,8 @@
 - **File:** data_collection  
 - **Duration:** <5 minutes
 
-## Step 2: Re-annotate batch1_sampled (66 utterances)
-- **Duration:** <15 minutes
+## Step 2: Re-annotate batch1_sampled (xx utterances)
+- **Duration:** 
 - **Instructions:**
     - Annotators open `batch1_sampled_a*` in their folder. They are granted access to batch 1 videos.
     - Everyone goes through videos in **batch1 videos** according to the ID number listed on the annotation sheet.
@@ -32,8 +32,8 @@
         3. Label the unclear ones as "a" (for ambiguous).
     - After annotation, resolve the "a" label through a discussion session (either agree on a majority vote or dispose of it).
 
-## Step 3: Re-annotate batch2_sampled (116 utterances)
-- **Duration:** <20 minutes
+## Step 3: Re-annotate batch2_sampled (xx utterances)
+- **Duration:** 
 - **Instructions:**
     - Annotators open `batch2_sampled_a*` in their folder. They are granted access to batch 2 videos.
     - Everyone goes through videos in **batch 2 videos** according to the ID number listed on the assigned annotation sheet.
@@ -43,8 +43,8 @@
         3. Label the unclear ones as "a" (for ambiguous).
     - After annotation, resolve the "a" label through a discussion session (either agree on a majority vote or dispose of it).
 
-## Step 4: Re-annotate batch3_sampled (130 utterances)
-- **Duration:** <30 minutes
+## Step 4: Re-annotate batch3_sampled (xx utterances)
+- **Duration:** 
 - **Instructions:**
     - Annotators open `batch3_sampled_a*` in their folder. They are granted access to batch 3 videos.
     - Everyone goes through videos in **batch 3 videos** according to the ID number listed on the assigned annotation sheet.
