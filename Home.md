@@ -34,14 +34,18 @@ The dataset contains:
 <img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png" alt="Example of multimodal sarcasm" width="350" height="200"/>
 [[253.mp4|https://github.com/x-y-g/MCSD/blob/main/253.mp4]]
 
+
+
 - **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. See the example below:
 
-<img src="https://github.com/x-y-g/MCSD/blob/main/context.png" alt="Example of context dependency" width="500" height="200"/>
+<img src="https://github.com/x-y-g/MCSD/blob/main/context.png" alt="Example of context dependency" width="560" height="200"/>
+
 
 
 - **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles. The example below shows the top 20 speakers.
 
 <img src="https://github.com/x-y-g/MCSD/blob/main/speakers.png" alt="Speaker distribution" width="320" height="250"/>
+
 
 
 ## 2. Data Curation Pipeline 🛠️
