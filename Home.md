@@ -1,9 +1,9 @@
 
 # Multimodal Chinese Sarcasm Dataset (MCSD 1.0) 😜
 
-We introduce the MCSD dataset, a well-curated collection of annotated stand-up comedy videos. We propose a framework that balances sarcasm’s inherent ambiguity with interpretative diversity, implementing a sarcasm-first approach and subset re-annotation to streamline the process. We standardize the collection and annotation pipeline to ensure reproducibility and support high-quality dataset creation.🤖💡
+We introduce the MCSD dataset, a well-curated collection of annotated stand-up comedy videos. We use a framework that balances sarcasm’s inherent ambiguity with interpretative diversity, implementing a sarcasm-first approach and subset re-annotation to streamline the process. Below, you can find our standardized method to replicate the dataset curation.🤖💡
 
-You can download the full dataset by filling in the google form, we will reply you within 1 working day. 
+You can download the full dataset by filling in the [Google form ](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing),(we will reply you within 1 working day). 
 
 
 ## 1. Dataset Overview 🧐
@@ -47,12 +47,10 @@ The dataset contains:
 ## 2. Data Curation Pipeline 🛠️
 
 The creation of **MCSD 1.0** involved the following stages:
-- ### **2.1 [[Data collection]]**
-- ### **2.2 [[Annotation guidelines]]**
-- ### **2.3 [[Re-annotation instructions]]**
-graph TD;
-    A[Start: Re-Annotation Process] -->|Step 1| B[Revisit Sarcasm Definition (<5 min)]
-    B -->|Step 2| C[Re-Annotate Batch 1 (66 Utterances) (<15 min)]
+- ### **2.1 [[Data collection]]** [download English] [download Chinese]
+- ### **2.2 [[Annotation guidelines]]**  [download English] [download Chinese]
+- ### **2.3 [[Re-annotation instructions]]**  [download English] [download Chinese]
+
 
 
 ## 3. Ethical Considerations 🤝
@@ -60,8 +58,6 @@ graph TD;
 Ensuring ethical practices in data collection, annotation, and usage is crucial for our dataset. The following ethical guidelines were observed during the creation of this dataset:
 
 - **Fair use**: To ensure compliance with fair use guidelines for YouTube data in research, we utilized the YouTube Data API ( https://developers.google.com/youtube/v3/getting-started/?target=_blank) to access the videos.
-
-- **Cultural sensitivity**: Given that the dataset includes Mandarin Chinese stand-up comedy, we’ve made efforts to ensure the content is representative of cultural diversity and that sensitive topics are handled appropriately.
 
 - **Ethical approval**: The research and dataset creation process have been reviewed and approved by an ethical committee to ensure compliance with established ethical regulations in EU.
 
