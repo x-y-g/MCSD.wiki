@@ -1,16 +1,18 @@
 # Annotator Guidelines for Dataset Annotation
 
-## a. For Annotator 1
+## Prepare documents
+
+### a. For Annotator 1
 - **batch1_sampled** (for the purpose of original certainty annotation)
 - **batch2_sampled** (for the purpose of re-annotation)
 - **batch3_sampled** (for the purpose of re-annotation)
 
-## b. For Annotator 2
+### b. For Annotator 2
 - **batch1_sampled** (for the purpose of re-annotation)
 - **batch2_sampled** (for the purpose of original certainty annotation)
 - **batch3_sampled** (for the purpose of re-annotation)
 
-## c. For Annotator 3
+### c. For Annotator 3
 - **batch1_sampled** (for the purpose of re-annotation)
 - **batch2_sampled** (for the purpose of re-annotation)
 - **batch3_sampled** (for the purpose of original certainty annotation)
