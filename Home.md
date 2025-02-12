@@ -14,7 +14,7 @@ The dataset contains:
 - A balanced set of **sarcasm and non-sarcasm** instances.
 
 
-### 1.1 Data statistics 
+### 1.1 Data Statistics 
 
 
 | Metric                  | Value        |
@@ -51,6 +51,9 @@ The creation of **MCSD 1.0** involved the following stages:
 - ### **2.2 [[Annotation guidelines]]**
 - ### **2.3 [[Re-annotation instructions]]**
 
+graph TD;
+    A[2.1 Data Collection] --> B[2.2 Annotation Guidelines]
+    B --> C[2.3 Re-Annotation Instructions]
 
 
 ## 3. Ethical Considerations 🤝
