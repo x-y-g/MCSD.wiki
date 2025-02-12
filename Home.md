@@ -68,7 +68,7 @@ Ensuring ethical practices in data collection, annotation, and usage is crucial 
 
 - **Fair use**: To ensure compliance with fair use guidelines for YouTube data in research, we utilized the YouTube Data API ( https://developers.google.com/youtube/v3/getting-started/?target=_blank) to access the videos.
 
-- **Ethical approval**: The research and dataset creation process have been reviewed and approved by an ethical committee to ensure compliance with established ethical regulations in EU.
+- **Ethical approval**: The research and dataset creation process have been reviewed and approved by an ethical committee to ensure compliance with established ethical regulations.
 
 
 ## 4. License 
