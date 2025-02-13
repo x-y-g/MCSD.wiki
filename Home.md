@@ -3,7 +3,7 @@
 
 We introduce the MCSD dataset, a well-curated collection of annotated stand-up comedy videos. We use a framework that balances sarcasm’s inherent ambiguity with interpretative diversity, implementing a sarcasm-first approach and subset re-annotation to streamline the process. Our standardized method can be used replicate the dataset curation in other languages.🤖💡
 
-You can download the full dataset by filling in the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing),(The dataset is under review and cannot be shared at this time)
+(The dataset is under review and cannot be shared at this time)
 
 ## 1. Dataset Overview 🧐
 
@@ -13,41 +13,7 @@ The dataset contains:
 - A balanced set of **sarcasm and non-sarcasm** instances.
 
 
-### 1.1 Data Statistics 
-
-
-| Metric                  | Value        |
-|-------------------------|--------------|
-| **Avg. length (token)**  | 41.45        |
-| **Avg. duration (s)**    | 14.07        |
-| **Total duration (h)**   | 10.57        |
-| **Total video segments** | 2705         |
-| **No. of sarcasm**       | 1350         |
-| **No. of non-sarcasm**   | 1355         |
- 
-
-### 1.2 Key Features:
-
-- **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm. See the example below:
-
-<img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png" alt="Example of multimodal sarcasm" width="350" height="200"/>
-[[253.mp4|https://github.com/x-y-g/MCSD/blob/main/253.mp4]]
-
-
-
-- **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. See the example below:
-
-<img src="https://github.com/x-y-g/MCSD/blob/main/context.png" alt="Example of context dependency" width="560" height="200"/>
-
-
-
-- **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles. The example below shows the top 20 speakers.
-
-<img src="https://github.com/x-y-g/MCSD/blob/main/speakers.png" alt="Speaker distribution" width="320" height="250"/>
-
-
-
-## 2. Data Curation Pipeline 🛠️
+## Data Curation Pipeline 🛠️
 
 The creation of **MCSD 1.0** involved the following stages:
 - ### **2.1 [[Data collection]]** 
