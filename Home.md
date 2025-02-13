@@ -1,7 +1,7 @@
 
 # Multimodal Chinese Sarcasm Dataset (MCSD 1.0) 😜
 
-We introduce the MCSD dataset, a well-curated collection of annotated stand-up comedy videos. We use a framework that balances sarcasm’s inherent ambiguity with interpretative diversity, implementing a sarcasm-first approach and subset re-annotation to streamline the process. Our standardized method can be used replicate the dataset curation in other languages.🤖💡
+We introduce the MCSD dataset, a collection of annotated stand-up comedy videos. We use a framework that balances sarcasm’s inherent ambiguity with interpretative diversity, implementing a sarcasm-first approach and subset re-annotation to streamline the process. Our standardized method can be used replicate the dataset curation in other languages.🤖💡
 
 (The dataset is under review and cannot be shared at this time)
 
