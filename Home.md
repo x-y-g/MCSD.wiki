@@ -133,7 +133,7 @@ The following document was shared with annotators for the re-annotation process:
 
 Ensuring ethical practices in data collection, annotation, and usage is crucial for our dataset. The following ethical guidelines were observed during the creation of this dataset:
 
-- **Fair use**: To ensure compliance with fair use guidelines for YouTube data in research, we utilized the YouTube Data API ( https://developers.google.com/youtube/v3/getting-started/?target=_blank) to access the videos.
+- **Fair use**: We ensure compliance with fair use guidelines for YouTube data in research. We have joint the [YouTube Researcher Program](https://research.youtube/) and are eligible to use YouTube data in research.
 
 - **Ethical approval**: The research and dataset creation process have been reviewed and approved by the institution ethical committee to ensure compliance with established ethical regulations.
 
