@@ -3,8 +3,6 @@
 
 We introduce MCSD, containing 10.57 hours of video (aligned with post-edited error-free transcriptions). The dataset achieved a Fleiss’ kappa of 0.74 (unweighted) and 0.79 (annotation certainty-weighted). Validation using a SVM achieves a 76.64% F1-score. Our standardized annotation pipeline can be used to replicate the dataset curation in other languages.🤖💡
 
-You can download the full dataset by filling in the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing).
-
 <br><br> 
 
 ## 1. Dataset Overview 🧐
@@ -13,6 +11,8 @@ The dataset contains:
 - **10.57 hours** ⏳ of stand-up comedy videos in Mandarin Chinese 🇨🇳🗣️.
 - Multimodal data 🎥, including: **video**🎬, **audio** 🔊, and **text✏️** and the aligned transcriptions.
 - A balanced set of **sarcasm and non-sarcasm** instances.
+
+You can download the full dataset by filling in the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing).
 
 <br><br> 
 
@@ -64,13 +64,26 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 <br><br> 
 
 ## Data Curation Pipeline 🛠️
+We provide our annotation pipeline below, which can be used to replicate the dataset curation in other languages.
 
 The creation of **MCSD 1.0** involved the following stages:
 - ### **2.1 [[Data collection]]** 
+
+_The source of the dataset is of significant importance as it reflects nuanced facets of sarcasm. Diverse sources, such as social media dialogues, public debates could potentially offer a broader spectrum of sarcasm nuances._
+
 [download English](https://github.com/x-y-g/MCSD/blob/main/data_collection_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/data_collection_CN.pdf)
 
+<br> 
+
 - ### **2.2 [[Annotation guidelines]]**  
+
+_Considering the cultural variability in interpreting sarcasm, it is encouraged to provide annotators with comprehensive guidelines. These guidelines should not constrain interpretations but offer a broad framework for understanding sarcasm across diverse cultural and linguistic contexts._
+To address this, we developed a guideline that includes: (a) sarcasm definition and characteristics, (b) examples of sarcastic and non-sarcastic expressions, and (c) self-testing cases.
+To maintain quality and consistency, we employed annotators with linguistics background and provided them with training before annotation, we held weekly meetings to review examples and address ambiguous cases through discussion, progressively refining alignment.
+
 [download English](https://github.com/x-y-g/MCSD/blob/main/annotation_guideline_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/annotation_guidlines_CN.pdf)
+
+<br> 
 
 - ### **2.3 [[Re-annotation instructions]]**  
 [download English](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_CN.pdf)
