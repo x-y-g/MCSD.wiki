@@ -49,13 +49,13 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 <img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png" alt="Example of multimodal sarcasm" width="350" height="200"/>
 [[sample_multimodal_sarcasm.mp4|https://github.com/x-y-g/MCSD/blob/main/253.mp4]]
 
-<br>
+***
 
 - **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. See the example below:
 
 <img src="https://github.com/x-y-g/MCSD/blob/main/context.png" alt="Example of context dependency" width="560" height="200"/>
 
-<br>
+***
 
 - **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles. The example below shows the top 20 speakers.
 
@@ -79,7 +79,7 @@ The source of the dataset plays a crucial role, as it reflects the nuanced and c
 
 #### 🔹 2.2.1 Annotation Guidelines
 
-Given the **cultural and contextual variability** in sarcasm interpretation, we developed a comprehensive annotation guideline to ensure annotator consistency without constraining their interpretative flexibility.
+Given the cultural and contextual variability in sarcasm interpretation, we developed a comprehensive annotation guideline to ensure annotator consistency without constraining their interpretative flexibility.
 
 Our guideline includes:
 - (a) A working definition and key features of sarcasm  
@@ -100,28 +100,28 @@ Here are two examples where annotation labels were finalized through discussion:
 **[ambiguous1 (video)](https://github.com/x-y-g/MCSD/blob/main/141.mp4)**  
 `Transcript:`  
 _关键是，他还在那儿啊，跑得快的拍个灯。跑不动的，换个人，这是什么能量守候，把我们的动能全转化成他的无能。_  
-**(ENG:** _The key is, he's still standing there. Those who can run, tap the light. If you can't, get someone else. What kind of energy guarding is this? Turning all our energy into his incompetence._ **)**
+(ENG:_The key is, he's still standing there. Those who can run, tap the light. If you can't, get someone else. What kind of energy guarding is this? Turning all our energy into his incompetence._)
 
-**Analysis:**  
+Analysis:
 Initially labeled as sarcastic due to rhetorical and metaphorical cues. After discussion, annotators agreed the speaker was making a **literal critique** rather than expressing irony.  
-✅ **Final label:** `non-sarcastic`
+✅ Final label: `non-sarcastic`
 
 ---
 
 **[ambiguous2 (video)](https://github.com/x-y-g/MCSD/blob/main/846.mp4)**  
 `Transcript:`  
 _我大学专业是水产养殖。现在讲脱口秀，一直没告诉家里这个事，直到前几天，我妹妹偷带我爸妈过来看我演出，他们才知道我学的是水产养殖。_  
-**(ENG:** _My major in college was aquaculture. Now I do stand-up comedy. I never told my family—until a few days ago, when my sister secretly brought my parents to my show. That’s when they found out I majored in aquaculture._ **)**
+(ENG:_My major in college was aquaculture. Now I do stand-up comedy. I never told my family—until a few days ago, when my sister secretly brought my parents to my show. That’s when they found out I majored in aquaculture._)
 
-**Analysis:**  
+Analysis:
 Though self-deprecating, the humor lies in the **reveal**, not in irony. Annotators agreed it is a **humorous anecdote**, not sarcasm.  
-✅ **Final label:** `non-sarcastic`
+✅ Final label:`non-sarcastic`
 
 ---
 
 #### 🛠️ 2.2.2 Annotation Tools
 
-Unlike prior work that performs segmentation and annotation across an entire corpus, our **sarcasm-first strategy** prioritizes likely sarcastic utterances. Each sarcastic clip is paired with a nearby non-sarcastic segment to ensure **label and speaker balance**.
+Unlike prior work that performs segmentation and annotation across an entire corpus, our **sarcasm-first strategy** prioritizes likely sarcastic utterances. Each sarcastic clip is paired with a nearby non-sarcastic segment to ensure label and speaker balance.
 
 We used [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) to perform segmentation and annotation simultaneously.
 
@@ -132,17 +132,17 @@ We used [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) t
 
 ### **2.3 Inter-Annotator Agreement (IAA)**
 
-To assess annotation reliability, we used a **subset re-annotation strategy** and calculated agreement using **Fleiss' Kappa**.
+To assess annotation reliability, we used a **subset re-annotation strategy** and calculated agreement using Fleiss' Kappa.
 
-**Process overview:**
+Process overview:
 1. Randomly sample 10–20% of each annotator’s labeled data (balanced across sarcastic and non-sarcastic classes).
-2. Each annotator re-annotates the other’s samples **without access to original labels**.
-3. Annotators also indicate **certainty levels**:  
+2. Each annotator re-annotates the other’s samples without access to original labels.
+3. Annotators also indicate certainty levels:  
    - `Very certain = 2`  
    - `Somewhat certain = 1`
 4. Final agreement scores:  
-   - **Unweighted Fleiss’ Kappa:** `0.74`  
-   - **Certainty-weighted Fleiss’ Kappa:** `0.79`
+   - Unweighted Fleiss’ Kappa: `0.74`  
+   - Certainty-weighted Fleiss’ Kappa: `0.79`
 
 📄 **Download re-annotation guideline:**  
 [English](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_EN.pdf) | [Chinese](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_CN.pdf)
@@ -175,8 +175,6 @@ Under the following terms:
 No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
 
 Full license available at: https://creativecommons.org/licenses/by-sa/4.0/legalcode
-
-***
 
 
 
