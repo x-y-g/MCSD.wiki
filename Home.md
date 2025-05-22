@@ -64,70 +64,90 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 <br><br> 
 
 ## Data Curation Pipeline 🛠️
-We provide our annotation pipeline below, which can be used as a framework to curate datasets in other languages🌐.
+
+This pipeline outlines our annotation process and can serve as a framework for curating sarcasm datasets in other languages and domains.🌐
+
+---
 
 ### **2.1 Data collection** 
 
-_The source of the dataset is of significant importance as it reflects nuanced facets of sarcasm. Diverse sources, such as social media dialogues, public debates could potentially offer a broader spectrum of sarcasm nuances._
-Ethical considerations should be addressed at this phase. 
+The source of the dataset plays a crucial role, as it reflects the nuanced and culturally grounded expressions of sarcasm. While our current dataset is based on stand-up comedy, other diverse sources—such as social media dialogues and public debates—may offer broader sarcasm varieties.
 
-<br> 
+--- 
 
 ### **2.2 Annotation process**  
 
-- ### 2.2.1 Annotation guidelines
+####🔹2.2.1 Annotation guidelines
 
-_Considering the cultural variability in interpreting sarcasm, it is encouraged to provide annotators with comprehensive guidelines. These guidelines should not constrain interpretations but offer a broad framework for understanding sarcasm across diverse cultural and linguistic contexts._
+Given the **cultural and contextual variability** in sarcasm interpretation, we developed a comprehensive annotation guideline to ensure annotator consistency without constraining their interpretative flexibility.
 
-To address this, we developed a guideline that includes: (a) sarcasm definition and characteristics, (b) examples of sarcastic and non-sarcastic expressions, and (c) self-testing cases.
+Our guideline includes:
+- (a) A working definition and key features of sarcasm  
+- (b) Annotated examples of sarcastic and non-sarcastic utterances  
+- (c) Self-evaluation exercises to calibrate annotator understanding  
 
-The following document was used to **define sarcasm** for annotators:
+📄 **Download annotation guidelines:**  
+[English](https://github.com/x-y-g/MCSD/blob/main/definition_EN.pdf) | [Chinese](https://github.com/x-y-g/MCSD/blob/main/definition_CN.pdf)
 
-[download English](https://github.com/x-y-g/MCSD/blob/main/definition_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/definition_CN.pdf)
+To ensure quality, annotators with a background in linguistics were selected and trained. We conducted weekly review meetings to resolve ambiguous cases collaboratively and improve label alignment over time.
 
-To maintain quality and consistency, we employed annotators with linguistics background and provided them with training before annotation, we held weekly meetings to review examples and address ambiguous cases through discussion, progressively refining alignment. 
+#### 💬 Examples of Ambiguous Cases
 
-Here are samples of ambiguous cases that we resolved in discussion:
+Here are two examples where annotation labels were finalized through discussion:
 
-[ambiguous1](https://github.com/x-y-g/MCSD/blob/main/141.mp4)
+---
 
-`Transcript: 关键是，他还在那儿啊，跑得快的拍个灯。跑不动的，换个人，这是什么能量守候，把我们的动能全转化成他的无能。`
-`(ENG: The key is, he's still standing there. Those who can run, tap the light. If you can't, get someone else. What kind of energy guarding is this? Turning all our energy into his incompetence.)`
+**[ambiguous1 (video)](https://github.com/x-y-g/MCSD/blob/main/141.mp4)**  
+`Transcript:`  
+_关键是，他还在那儿啊，跑得快的拍个灯。跑不动的，换个人，这是什么能量守候，把我们的动能全转化成他的无能。_  
+**(ENG:** _The key is, he's still standing there. Those who can run, tap the light. If you can't, get someone else. What kind of energy guarding is this? Turning all our energy into his incompetence._ **)**
 
-`The speaker’s statement was initially perceived as sarcastic due to its rhetorical and metaphorical phrasing. Upon closer analysis, the group agreed that the speaker is delivering a literal critique rather than implying a contrasting meaning, which is a key characteristic of sarcasm.`
+**Analysis:**  
+Initially labeled as sarcastic due to rhetorical and metaphorical cues. After discussion, annotators agreed the speaker was making a **literal critique** rather than expressing irony.  
+✅ **Final label:** `non-sarcastic`
 
-<br> 
+---
 
-[ambiguous2](https://github.com/x-y-g/MCSD/blob/main/846.mp4)
+**[ambiguous2 (video)](https://github.com/x-y-g/MCSD/blob/main/846.mp4)**  
+`Transcript:`  
+_我大学专业是水产养殖。现在讲脱口秀，一直没告诉家里这个事，直到前几天，我妹妹偷带我爸妈过来看我演出，他们才知道我学的是水产养殖。_  
+**(ENG:** _My major in college was aquaculture. Now I do stand-up comedy. I never told my family—until a few days ago, when my sister secretly brought my parents to my show. That’s when they found out I majored in aquaculture._ **)**
 
-`Transcript: 我大学专业是水产养殖。现在讲脱口秀，一直没告诉家里这个事，直到前几天，我妹妹偷带我爸妈过来看我演出，他们才知道我学的是水产养殖。`
-`(ENG: My major in college was aquaculture. Now I do stand-up comedy. I never told my family about it—until a few days ago, when my sister secretly brought my parents to watch my performance. That’s when they found out I majored in aquaculture.)`
+**Analysis:**  
+Though self-deprecating, the humor lies in the **reveal**, not in irony. Annotators agreed it is a **humorous anecdote**, not sarcasm.  
+✅ **Final label:** `non-sarcastic`
 
-`This utterance may initially seem sarcastic due to its self-deprecating tone and contrast between “aquaculture” and “stand-up comedy.” However, the punchline lies in the unexpected twist that the family only now discovered the speaker’s academic background, not in verbal irony or contradiction between literal and intended meaning.
+---
 
-<br> 
+#### 🛠️ 2.2.2 Annotation Tools
 
-- ### 2.2.2 Annotation tools
+Unlike prior work that performs segmentation and annotation across an entire corpus, our **sarcasm-first strategy** prioritizes likely sarcastic utterances. Each sarcastic clip is paired with a nearby non-sarcastic segment to ensure **label and speaker balance**.
 
-Unlike prior work that performs segmentation and annotation across the entire dataset, our **sarcasm-first strategy** prioritizes sarcastic utterances. Then, each is paired with a nearby non-sarcastic segment to maintain balance (speaker, and label).
-The tool [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) was applied to conduct segmentation & annotation simultaneously. 
+We used [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) to perform segmentation and annotation simultaneously.
 
-The following document was shared with annotator for annotation instruction:
+📄 **Download annotation instruction document:**  
+[English](https://github.com/x-y-g/MCSD/blob/main/annotation_guideline_EN.pdf) | [Chinese](https://github.com/x-y-g/MCSD/blob/main/annotation_guidlines_CN.pdf)
 
-[download English](https://github.com/x-y-g/MCSD/blob/main/annotation_guideline_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/annotation_guidlines_CN.pdf)
+---
 
-<br> 
+### **2.3 Inter-Annotator Agreement (IAA)**
 
-### **2.3 Inner-annotator agreement**  
+To assess annotation reliability, we used a **subset re-annotation strategy** and calculated agreement using **Fleiss' Kappa**.
 
-To assess the reliability of our dataset, we employed a subset re-annotation process, and calculated agreement using Fleiss' Kappa.
-To implement, we first extracted re-annotated samples from each annotator's work (Use Random sampling to ensure balanced representation of sarcastic and non-sarcastic utterances), then each annotator re-annotated the subset from the other two without seeing original labels. We view sarcasm as a spectrum (from strong to mild) and use a multi-tier approach, where annotators indicate their certainty (Very certain = 2, Somewhat certain = 1). After re-annotation, we calculated IAA using Fleiss' Kappa. 
+**Process overview:**
+1. Randomly sample 10–20% of each annotator’s labeled data (balanced across sarcastic and non-sarcastic classes).
+2. Each annotator re-annotates the other’s samples **without access to original labels**.
+3. Annotators also indicate **certainty levels**:  
+   - `Very certain = 2`  
+   - `Somewhat certain = 1`
+4. Final agreement scores:  
+   - **Unweighted Fleiss’ Kappa:** `0.74`  
+   - **Certainty-weighted Fleiss’ Kappa:** `0.79`
 
-The following document was shared with annotators for the re-annotation process:
+📄 **Download re-annotation guideline:**  
+[English](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_EN.pdf) | [Chinese](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_CN.pdf)
 
-[download English](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_CN.pdf)
-
-<br><br> 
+<br>
 
 ## 3. Ethical Considerations 🤝
 
