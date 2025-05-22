@@ -71,7 +71,7 @@ This pipeline outlines our annotation process and can serve as a framework for c
 
 ### **2.1 Data collection** 
 
-The source of the dataset plays a crucial role, as it reflects the nuanced and culturally grounded expressions of sarcasm. While our current dataset is based on stand-up comedy, other diverse sources—such as social media dialogues and public debates—may offer broader sarcasm varieties.
+The source of the dataset plays a crucial role, as it reflects the nuanced and culturally grounded expressions of sarcasm. While our current dataset is based on stand-up comedy, other diverse sources such as social media dialogues and public debates may offer broader sarcasm varieties.
 
 --- 
 
