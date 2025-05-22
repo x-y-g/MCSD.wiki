@@ -1,9 +1,9 @@
 
 # Multimodal Chinese Sarcasm Dataset (MCSD 1.0) 😜
 
-We introduce the MCSD dataset, a well-curated collection of annotated stand-up comedy videos. We use a framework that balances sarcasm’s inherent ambiguity with interpretative diversity, implementing a sarcasm-first approach and subset re-annotation to streamline the process. Our standardized method can be used to replicate the dataset curation in other languages.🤖💡
+We introduce MCSD, containing 10.57 hours of video (aligned with post-edited error-free transcriptions). The dataset achieved a Fleiss’ kappa of 0.74 (unweighted) and 0.79 (annotation certainty-weighted). Validation using a SVM achieves a 76.64% F1-score. Our standardized annotation pipeline can be used to replicate the dataset curation in other languages.🤖💡
 
-You can download the full dataset by filling in the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing)
+You can download the full dataset by filling in the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing).
 
 
 ## 1. Dataset Overview 🧐
@@ -13,9 +13,21 @@ The dataset contains:
 - Multimodal data 🎥, including: **video**🎬, **audio** 🔊, and **text✏️** and the aligned transcriptions.
 - A balanced set of **sarcasm and non-sarcasm** instances.
 
+Comparison with existing publicly available multimodal sarcasm detection datasets:
+
+| Dataset                           | Year | Source                                                        | Language     | Modality     | Label                                                                                  | Size                                                 | IAA Score (Sarcasm)           |
+|-----------------------------------|------|----------------------------------------------------------------|--------------|--------------|----------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|
+| MUStARD (Castro et al., 2019)     | 2019 | TV series (Friends, The Golden Girls, Sarcasmaholics, MELD)    | English      | T, A, V      | Sarcasm, non-sarcasm                                                                   | 3.68 h; 690 utterances (~5.22s), context ~14s        | 0.59, Cohen’s Kappa           |
+| SEmoji MUStARD (Chauhan et al., 2020) | 2020 | MUStARD                                                        | English      | T, A, V      | Sarcasm, non-sarcasm, sentiment, emotions (e.g., disgust, happy, anger, etc.)         | 3.68 h                                              | -                             |
+| Spanish Dataset (Alnajjar & Hämäläinen, 2021) | 2021 | Animations (South Park, Archer)                                | Spanish      | T, A, V      | Sarcasm, non-sarcasm, sarcastic sub-types                                              | 976 samples                                          | -                             |
+| SEEmoji MUStARD (Chauhan et al., 2022) | 2022 | MUStARD                                                        | English      | T, A, V, Emoji | Sarcasm, non-sarcasm, sentiment, emotions, emojis                                      | 3.68 h                                              | -                             |
+| MUStARD++ (Ray et al., 2022)      | 2022 | MUStARD, MELD                                                  | English      | T, A, V      | Sarcasm, sarcasm sub-types, sentiment, emotion, valence/arousal                       | 7.36 h                                              | 0.595, Cohen’s Kappa          |
+| MaSaC (Bedi et al., 2023)         | 2023 | TV series (Sarabhai vs. Sarabhai)                              | Hindi-English| T, A, V      | Sarcasm, non-sarcasm, humorous, non-humorous                                           | 15,576 samples                                       | 0.681, Cohen’s Kappa          |
+
+
+ 
 
 ### 1.1 Data Statistics 
-
 
 | Metric                  | Value        |
 |-------------------------|--------------|
