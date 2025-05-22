@@ -75,9 +75,9 @@ The source of the dataset plays a crucial role, as it reflects the nuanced and c
 
 --- 
 
-### **2.2 Annotation process**  
+### **2.2 Annotation Process**
 
-####🔹2.2.1 Annotation guidelines
+#### 🔹 2.2.1 Annotation Guidelines
 
 Given the **cultural and contextual variability** in sarcasm interpretation, we developed a comprehensive annotation guideline to ensure annotator consistency without constraining their interpretative flexibility.
 
@@ -86,7 +86,7 @@ Our guideline includes:
 - (b) Annotated examples of sarcastic and non-sarcastic utterances  
 - (c) Self-evaluation exercises to calibrate annotator understanding  
 
-📄 **Download annotation guidelines:**  
+📄 **Download definitions:**  
 [English](https://github.com/x-y-g/MCSD/blob/main/definition_EN.pdf) | [Chinese](https://github.com/x-y-g/MCSD/blob/main/definition_CN.pdf)
 
 To ensure quality, annotators with a background in linguistics were selected and trained. We conducted weekly review meetings to resolve ambiguous cases collaboratively and improve label alignment over time.
