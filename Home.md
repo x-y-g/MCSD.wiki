@@ -66,37 +66,43 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 ## Data Curation Pipeline 🛠️
 We provide our annotation pipeline below, which can be used as a framework to curate datasets in other languages🌐.
 
-- ### **2.1 Data collection** 
+### **2.1 Data collection** 
 
 _The source of the dataset is of significant importance as it reflects nuanced facets of sarcasm. Diverse sources, such as social media dialogues, public debates could potentially offer a broader spectrum of sarcasm nuances._
 Ethical considerations should be addressed at this phase. 
 
 <br> 
 
-- ### **2.2 Annotation process**  
+### **2.2 Annotation process**  
 
-### Annotation guidelines
+- ### Annotation guidelines
 
 _Considering the cultural variability in interpreting sarcasm, it is encouraged to provide annotators with comprehensive guidelines. These guidelines should not constrain interpretations but offer a broad framework for understanding sarcasm across diverse cultural and linguistic contexts._
 
 To address this, we developed a guideline that includes: (a) sarcasm definition and characteristics, (b) examples of sarcastic and non-sarcastic expressions, and (c) self-testing cases.
 
-The following document was used to **define sarcasm** among annotators:
+The following document was used to **define sarcasm** for annotators:
+
 [download English](https://github.com/x-y-g/MCSD/blob/main/data_collection_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/data_collection_CN.pdf)
 
 To maintain quality and consistency, we employed annotators with linguistics background and provided them with training before annotation, we held weekly meetings to review examples and address ambiguous cases through discussion, progressively refining alignment. 
 
 Here are samples of ambiguous cases.
 
-### Annotation tools
+- ### Annotation tools
 
 Unlike prior work that performs segmentation and annotation across the entire dataset, our **sarcasm-first strategy** prioritizes sarcastic utterances. Then, each is paired with a nearby non-sarcastic segment to maintain balance (speaker, and label).
-The tool [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) was applied to conduct segmentation & annotation simultaneously:
+The tool [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) was applied to conduct segmentation & annotation simultaneously. Below is the document we shared to annotator for annotation instruction:
+
 [download English](https://github.com/x-y-g/MCSD/blob/main/annotation_guideline_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/annotation_guidlines_CN.pdf)
 
 <br> 
 
-- ### **2.3 [[Re-annotation instructions]]**  
+### **2.3 Inner-annotator agreement**  
+
+To assess the reliability of our dataset, we employed a subset re-annotation process, and calculated agreement using Fleiss' Kappa.
+To implement, we first extracted re-annotated samples from each annotator's work (Use Random sampling to ensure balanced representation of sarcastic and non-sarcastic utterances), then each annotator re-annotated the subset from the other two without seeing original labels. We view sarcasm as a spectrum (from strong to mild) and use a multi-tier approach, where annotators indicate their certainty (Very certain = 2, Somewhat certain = 1). After re-annotation, we calculated IAA using Fleiss' Kappa. The document shared to annotators in this process is as follows:
+
 [download English](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_CN.pdf)
 
 <br><br> 
