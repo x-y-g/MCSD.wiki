@@ -92,7 +92,9 @@ Here are samples of ambiguous cases.
 - ### Annotation tools
 
 Unlike prior work that performs segmentation and annotation across the entire dataset, our **sarcasm-first strategy** prioritizes sarcastic utterances. Then, each is paired with a nearby non-sarcastic segment to maintain balance (speaker, and label).
-The tool [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) was applied to conduct segmentation & annotation simultaneously. Below is the document we shared to annotator for annotation instruction:
+The tool [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) was applied to conduct segmentation & annotation simultaneously. 
+
+The following document was shared with annotator for annotation instruction:
 
 [download English](https://github.com/x-y-g/MCSD/blob/main/annotation_guideline_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/annotation_guidlines_CN.pdf)
 
@@ -101,7 +103,9 @@ The tool [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) 
 ### **2.3 Inner-annotator agreement**  
 
 To assess the reliability of our dataset, we employed a subset re-annotation process, and calculated agreement using Fleiss' Kappa.
-To implement, we first extracted re-annotated samples from each annotator's work (Use Random sampling to ensure balanced representation of sarcastic and non-sarcastic utterances), then each annotator re-annotated the subset from the other two without seeing original labels. We view sarcasm as a spectrum (from strong to mild) and use a multi-tier approach, where annotators indicate their certainty (Very certain = 2, Somewhat certain = 1). After re-annotation, we calculated IAA using Fleiss' Kappa. The document shared to annotators in this process is as follows:
+To implement, we first extracted re-annotated samples from each annotator's work (Use Random sampling to ensure balanced representation of sarcastic and non-sarcastic utterances), then each annotator re-annotated the subset from the other two without seeing original labels. We view sarcasm as a spectrum (from strong to mild) and use a multi-tier approach, where annotators indicate their certainty (Very certain = 2, Somewhat certain = 1). After re-annotation, we calculated IAA using Fleiss' Kappa. 
+
+The following document was shared with annotators for the re-annotation process:
 
 [download English](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_CN.pdf)
 
