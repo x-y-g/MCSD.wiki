@@ -5,6 +5,8 @@ We introduce the MCSD dataset, a well-curated collection of annotated stand-up c
 
 You can download the full dataset by filling in the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing)
 
+***
+
 ## 1. Dataset Overview 🧐
 
 The dataset contains:
