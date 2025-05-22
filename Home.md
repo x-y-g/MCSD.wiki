@@ -13,6 +13,7 @@ The dataset contains:
 - Multimodal data 🎥, including: **video**🎬, **audio** 🔊, and **text✏️** and the aligned transcriptions.
 - A balanced set of **sarcasm and non-sarcasm** instances.
 
+
 Comparison with existing publicly available multimodal sarcasm detection datasets:
 
 | Dataset                           | Year | Source                                                        | Language     | Modality     | Label                                                                                  | Size                                                 | IAA Score (Sarcasm)           |
@@ -24,9 +25,8 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 | MUStARD++ (Ray et al., 2022)      | 2022 | MUStARD, MELD                                                  | English      | T, A, V      | Sarcasm, sarcasm sub-types, sentiment, emotion, valence/arousal                       | 7.36 h                                              | 0.595, Cohen’s Kappa          |
 | MaSaC (Bedi et al., 2023)         | 2023 | TV series (Sarabhai vs. Sarabhai)                              | Hindi-English| T, A, V      | Sarcasm, non-sarcasm, humorous, non-humorous                                           | 15,576 samples                                       | 0.681, Cohen’s Kappa          |
 
-
+<br><br> 
  
-
 ### 1.1 Data Statistics 
 
 | Metric                  | Value        |
