@@ -5,6 +5,7 @@ We introduce MCSD, containing 10.57 hours of video (aligned with post-edited err
 
 You can download the full dataset by filling in the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing).
 
+<br><br> 
 
 ## 1. Dataset Overview 🧐
 
@@ -13,6 +14,7 @@ The dataset contains:
 - Multimodal data 🎥, including: **video**🎬, **audio** 🔊, and **text✏️** and the aligned transcriptions.
 - A balanced set of **sarcasm and non-sarcasm** instances.
 
+<br><br> 
 
 Comparison with existing publicly available multimodal sarcasm detection datasets:
 
@@ -38,6 +40,7 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 | **No. of sarcasm**       | 1350         |
 | **No. of non-sarcasm**   | 1355         |
  
+<br><br> 
 
 ### 1.2 Key Features:
 
@@ -46,19 +49,19 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 <img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png" alt="Example of multimodal sarcasm" width="350" height="200"/>
 [[253.mp4|https://github.com/x-y-g/MCSD/blob/main/253.mp4]]
 
-
+<br><br> 
 
 - **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. See the example below:
 
 <img src="https://github.com/x-y-g/MCSD/blob/main/context.png" alt="Example of context dependency" width="560" height="200"/>
 
-
+<br><br> 
 
 - **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles. The example below shows the top 20 speakers.
 
 <img src="https://github.com/x-y-g/MCSD/blob/main/speakers.png" alt="Speaker distribution" width="320" height="250"/>
 
-
+<br><br> 
 
 ## Data Curation Pipeline 🛠️
 
@@ -72,7 +75,7 @@ The creation of **MCSD 1.0** involved the following stages:
 - ### **2.3 [[Re-annotation instructions]]**  
 [download English](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_CN.pdf)
 
-
+<br><br> 
 
 ## 3. Ethical Considerations 🤝
 
@@ -82,6 +85,7 @@ Ensuring ethical practices in data collection, annotation, and usage is crucial 
 
 - **Ethical approval**: The research and dataset creation process have been reviewed and approved by the institution ethical committee to ensure compliance with established ethical regulations.
 
+<br><br> 
 
 ## 4. License 
 
