@@ -75,7 +75,7 @@ Ethical considerations should be addressed at this phase.
 
 ### **2.2 Annotation process**  
 
-- ### Annotation guidelines
+- ### 2.2.1 Annotation guidelines
 
 _Considering the cultural variability in interpreting sarcasm, it is encouraged to provide annotators with comprehensive guidelines. These guidelines should not constrain interpretations but offer a broad framework for understanding sarcasm across diverse cultural and linguistic contexts._
 
@@ -89,7 +89,7 @@ To maintain quality and consistency, we employed annotators with linguistics bac
 
 Here are samples of ambiguous cases.
 
-- ### Annotation tools
+- ### 2.2.2 Annotation tools
 
 Unlike prior work that performs segmentation and annotation across the entire dataset, our **sarcasm-first strategy** prioritizes sarcastic utterances. Then, each is paired with a nearby non-sarcastic segment to maintain balance (speaker, and label).
 The tool [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) was applied to conduct segmentation & annotation simultaneously. 
