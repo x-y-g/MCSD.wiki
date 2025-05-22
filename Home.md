@@ -47,7 +47,7 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 - **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm. See the example below:
 
 <img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png" alt="Example of multimodal sarcasm" width="350" height="200"/>
-[[253.mp4|https://github.com/x-y-g/MCSD/blob/main/253.mp4]]
+[[sample_multimodal_sarcasm.mp4|https://github.com/x-y-g/MCSD/blob/main/253.mp4]]
 
 <br>
 
@@ -83,11 +83,29 @@ To address this, we developed a guideline that includes: (a) sarcasm definition 
 
 The following document was used to **define sarcasm** for annotators:
 
-[download English](https://github.com/x-y-g/MCSD/blob/main/data_collection_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/data_collection_CN.pdf)
+[download English](https://github.com/x-y-g/MCSD/blob/main/definition_EN.pdf) [download Chinese](https://github.com/x-y-g/MCSD/blob/main/definition_CN.pdf)
 
 To maintain quality and consistency, we employed annotators with linguistics background and provided them with training before annotation, we held weekly meetings to review examples and address ambiguous cases through discussion, progressively refining alignment. 
 
-Here are samples of ambiguous cases.
+Here are samples of ambiguous cases that we resolved in discussion:
+
+[ambiguous1](https://github.com/x-y-g/MCSD/blob/main/141.mp4)
+
+`Transcript: 关键是，他还在那儿啊，跑得快的拍个灯。跑不动的，换个人，这是什么能量守候，把我们的动能全转化成他的无能。`
+`(ENG: The key is, he's still standing there. Those who can run, tap the light. If you can't, get someone else. What kind of energy guarding is this? Turning all our energy into his incompetence.)`
+
+`The speaker’s statement was initially perceived as sarcastic due to its rhetorical and metaphorical phrasing. Upon closer analysis, the group agreed that the speaker is delivering a literal critique rather than implying a contrasting meaning, which is a key characteristic of sarcasm.`
+
+<br> 
+
+[ambiguous2](https://github.com/x-y-g/MCSD/blob/main/846.mp4)
+
+`Transcript: 我大学专业是水产养殖。现在讲脱口秀，一直没告诉家里这个事，直到前几天，我妹妹偷带我爸妈过来看我演出，他们才知道我学的是水产养殖。`
+`(ENG: My major in college was aquaculture. Now I do stand-up comedy. I never told my family about it—until a few days ago, when my sister secretly brought my parents to watch my performance. That’s when they found out I majored in aquaculture.)`
+
+`This utterance may initially seem sarcastic due to its self-deprecating tone and contrast between “aquaculture” and “stand-up comedy.” However, the punchline lies in the unexpected twist that the family only now discovered the speaker’s academic background, not in verbal irony or contradiction between literal and intended meaning.
+
+<br> 
 
 - ### 2.2.2 Annotation tools
 
