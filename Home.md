@@ -49,13 +49,13 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 <img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_exp.png" alt="Example of multimodal sarcasm" width="350" height="200"/>
 [[253.mp4|https://github.com/x-y-g/MCSD/blob/main/253.mp4]]
 
-<br><br> 
+<br>
 
 - **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. See the example below:
 
 <img src="https://github.com/x-y-g/MCSD/blob/main/context.png" alt="Example of context dependency" width="560" height="200"/>
 
-<br><br> 
+<br>
 
 - **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles. The example below shows the top 20 speakers.
 
@@ -64,9 +64,8 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 <br><br> 
 
 ## Data Curation Pipeline 🛠️
-We provide our annotation pipeline below, which can be used to replicate the dataset curation in other languages.
+We provide our annotation pipeline below, which can be used as a framework to curate datasets in other languages🌐.
 
-The creation of **MCSD 1.0** involved the following stages:
 - ### **2.1 [[Data collection]]** 
 
 _The source of the dataset is of significant importance as it reflects nuanced facets of sarcasm. Diverse sources, such as social media dialogues, public debates could potentially offer a broader spectrum of sarcasm nuances._
