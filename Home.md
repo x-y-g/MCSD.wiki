@@ -1,7 +1,7 @@
 
 # Multimodal Chinese Sarcasm Dataset (MCSD 1.0) 😜
 
-We introduce MCSD, containing 10.57 hours of video (aligned with post-edited error-free transcriptions). The dataset achieved a Fleiss’ kappa of 0.74 (unweighted) and 0.79 (annotation certainty-weighted). Validation using a SVM achieves a 76.64% F1-score. Our standardized annotation pipeline can be used to replicate the dataset curation in other languages (see Section [2.2 Annotation Process] below).🤖💡
+We introduce MCSD, containing 10.57 hours of video (aligned with post-edited error-free transcriptions). The dataset achieved a Fleiss’ kappa of 0.74 (unweighted) and 0.79 (annotation certainty-weighted). Validation using a SVM achieves a 76.64% F1-score. Our standardized annotation pipeline can be used to replicate the dataset curation in other languages (see `Section 2.2 Annotation process` below).🤖💡
 
 <br><br> 
 
