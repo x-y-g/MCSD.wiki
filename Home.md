@@ -103,7 +103,7 @@ _关键是，他还在那儿啊，跑得快的拍个灯。跑不动的，换个�
 (ENG:_The key is, he's still standing there. Those who can run, tap the light. If you can't, get someone else. What kind of energy guarding is this? Turning all our energy into his incompetence._)
 
 Analysis:
-Initially labeled as sarcastic due to rhetorical and metaphorical cues. After discussion, annotators agreed the speaker was making a **literal critique** rather than expressing irony.  
+Initially labeled as sarcastic due to rhetorical and metaphorical cues. After discussion, annotators agreed the speaker was making a literal critique rather than expressing irony.  
 ✅ Final label: `non-sarcastic`
 
 ---
@@ -114,14 +114,14 @@ _我大学专业是水产养殖。现在讲脱口秀，一直没告诉家里这�
 (ENG:_My major in college was aquaculture. Now I do stand-up comedy. I never told my family—until a few days ago, when my sister secretly brought my parents to my show. That’s when they found out I majored in aquaculture._)
 
 Analysis:
-Though self-deprecating, the humor lies in the **reveal**, not in irony. Annotators agreed it is a **humorous anecdote**, not sarcasm.  
+Though self-deprecating, the humor lies in the reveal, not in irony. Annotators agreed it is a humorous anecdote, not sarcasm.  
 ✅ Final label:`non-sarcastic`
 
 ---
 
 #### 🛠️ 2.2.2 Annotation Tools
 
-Unlike prior work that performs segmentation and annotation across an entire corpus, our **sarcasm-first strategy** prioritizes likely sarcastic utterances. Each sarcastic clip is paired with a nearby non-sarcastic segment to ensure label and speaker balance.
+Unlike prior work that performs segmentation and annotation across an entire corpus, our **sarcasm-first strategy** prioritizes sarcastic utterances. Each sarcastic clip is paired with a nearby non-sarcastic segment to ensure label and speaker balance.
 
 We used [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) to perform segmentation and annotation simultaneously.
 
