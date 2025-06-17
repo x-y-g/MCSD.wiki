@@ -58,9 +58,9 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 
 ***
 
-- **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles. The example below shows the top 20 speakers.
+- **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles.
 
-<img src="https://github.com/x-y-g/MCSD/blob/main/speakers.png" alt="Speaker distribution" width="320" height="250"/>
+
 
 <br><br> 
 
