@@ -14,7 +14,6 @@ The dataset contains:
 - Multimodal data 🎥, including: **video**🎬, **audio** 🔊, and **text✏️** and the aligned transcriptions.
 - A balanced set of **sarcasm and non-sarcasm** instances.
 
-You can download the full dataset by filling in the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSfXSNX8yu6_6ckJ74FVFjdkCKZddIIxpNPvBYurIxcmJL4wTw/viewform?usp=sharing).
 
 <br><br> 
 
