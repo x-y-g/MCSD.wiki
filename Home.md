@@ -174,16 +174,10 @@ Full license available at: https://creativecommons.org/licenses/by-sa/4.0/legalc
 
 ## Citation
 
-@data{A0NLTQ_2025,
-  author    = {Gao, Xiyuan and Bruce Xiao Wang and Meiling Zhang and Shuming Huang and Zhu Li and Shekhar Nayak and Matt Coler},
-  title     = {{MCSD 1.0 - Multimodal Chinese Sarcasm Dataset}},
-  publisher = {DataverseNL},
-  year      = {2025},
-  version   = {DRAFT VERSION},
-  doi       = {10.34894/A0NLTQ},
-  url       = {https://doi.org/10.34894/A0NLTQ}
-}
-
+Gao, Xiyuan, Bruce Xiao Wang, Meiling Zhang, Shuming Huang, Zhu Li, Shekhar Nayak, and Matt Coler.
+MCSD 1.0 - Multimodal Chinese Sarcasm Dataset.
+DataverseNL, 2025. DRAFT VERSION.
+https://doi.org/10.34894/A0NLTQ
 
 
 
