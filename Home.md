@@ -172,5 +172,20 @@ No additional restrictions — You may not apply legal terms or technological me
 Full license available at: https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
 
+Citation
+
+`@data{A0NLTQ_2025,`
+`author = {Gao, Xiyuan and Bruce Xiao Wang and Meiling Zhang and Shuming Huang and Zhu Li and Shekhar Nayak and Matt Coler},`
+`publisher = {DataverseNL},`
+`title = {{MCSD 1.0 - Multimodal Chinese Sarcasm Dataset}},`
+`year = {2025},`
+`version = {DRAFT VERSION},`
+`doi = {10.34894/A0NLTQ},`
+`url = {https://doi.org/10.34894/A0NLTQ}`
+`}`
+
+
+
+
 
 
