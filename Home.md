@@ -139,17 +139,15 @@ Process overview:
 
 📄 **Download re-annotation guideline:**  
 [English](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_EN.pdf) | [Chinese](https://github.com/x-y-g/MCSD/blob/main/reannotation_guidline_CN.pdf)
+<br><br>
 
-<br>
-
-## 3. Ethical Considerations 🤝
+## 3. Ethical Considerations
 
 Ensuring ethical practices in data collection, annotation, and usage is crucial for our dataset. The following ethical guidelines were observed during the creation of this dataset:
 
 - **Fair use**: We ensure compliance with fair use guidelines for YouTube data in research. We have joint the [YouTube Researcher Program](https://research.youtube/) and are eligible to use YouTube data in research.
 
 - **Ethical approval**: The research and dataset creation process have been reviewed and approved by the institution ethical committee to ensure compliance with established ethical regulations.
-
 <br><br> 
 
 ## 4. License 
@@ -157,17 +155,16 @@ Ensuring ethical practices in data collection, annotation, and usage is crucial 
 This dataset is licensed under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license.
 
 You are free to:
-Share — copy and redistribute the material in any medium or format.
-Adapt — remix, transform, and build upon the material.
+* Share — copy and redistribute the material in any medium or format.
+* Adapt — remix, transform, and build upon the material.
 
 Under the following terms:
-Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
-
-NonCommercial — You may not use the material for commercial purposes.
+* Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+* NonCommercial — You may not use the material for commercial purposes.
 
 No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
 
-Full license available at: https://creativecommons.org/licenses/by-nc/4.0/
+🔗 Full license available at: https://creativecommons.org/licenses/by-nc/4.0/
 <br><br> 
 
 ## 📚 Citation 
