@@ -25,6 +25,7 @@ The dataset contains:
 | **Total video segments** | 2705         |
 | **No. of sarcasm**       | 1350         |
 | **No. of non-sarcasm**   | 1355         |
+ 
 <br><br> 
 
 Comparison with existing publicly available multimodal sarcasm detection datasets:
@@ -153,20 +154,20 @@ Ensuring ethical practices in data collection, annotation, and usage is crucial 
 
 ## 4. License 
 
-Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+This dataset is licensed under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license.
 
 You are free to:
-
-- Share — copy and redistribute the material in any medium, format, or medium
-- Adapt — remix, transform, and build upon the material for any purpose, even commercially.
+Share — copy and redistribute the material in any medium or format.
+Adapt — remix, transform, and build upon the material.
 
 Under the following terms:
-- Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
-- ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
+Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+
+NonCommercial — You may not use the material for commercial purposes.
 
 No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
 
-Full license available at: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Full license available at: https://creativecommons.org/licenses/by-nc/4.0/
 <br><br> 
 
 ## 📚 Citation 
