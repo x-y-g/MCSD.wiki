@@ -58,13 +58,13 @@ Utterance distribution for the top 10 speakers. Overall, 139 speakers are includ
 
 ## Data Curation Pipeline 🛠️
 
-This pipeline outlines our annotation process and can serve as a framework for curating sarcasm datasets in other languages and domains.🌐
+This pipeline outlines the annotation process and can serve as a framework for curating sarcasm datasets in other languages and domains.🌐
 
 ---
 
 ### **2.1 Data collection** 
 
-The source of the dataset plays a crucial role, as it reflects the nuanced and culturally grounded expressions of sarcasm. While our current dataset is based on stand-up comedy, other diverse sources such as social media dialogues and public debates may offer broader sarcasm varieties.
+The source of the dataset plays a crucial role, as it reflects the nuanced and culturally grounded expressions of sarcasm. While the current dataset is based on stand-up comedy, other diverse sources such as social media dialogues and public debates may offer broader sarcasm varieties.
 
 --- 
 
@@ -72,9 +72,9 @@ The source of the dataset plays a crucial role, as it reflects the nuanced and c
 
 #### 🔹 2.2.1 Annotation Guidelines
 
-Given the cultural and contextual variability in sarcasm interpretation, we developed a comprehensive annotation guideline to ensure annotator consistency without constraining their interpretative flexibility.
+Given the cultural and contextual variability in sarcasm interpretation, a comprehensive annotation guideline is developed to ensure annotator consistency without constraining their interpretative flexibility.
 
-Our guideline includes:
+The guideline includes:
 - (a) A working definition and key features of sarcasm  
 - (b) Annotated examples of sarcastic and non-sarcastic utterances  
 - (c) Self-evaluation exercises to calibrate annotator understanding  
@@ -82,7 +82,7 @@ Our guideline includes:
 📄 **Download definitions:**  
 [English](https://github.com/x-y-g/MCSD/blob/main/definition_EN.pdf) | [Chinese](https://github.com/x-y-g/MCSD/blob/main/definition_CN.pdf)
 
-To ensure quality, annotators with a background in linguistics were selected and trained. We conducted weekly review meetings to resolve ambiguous cases collaboratively and improve label alignment over time.
+To ensure quality, annotators with a background in linguistics were selected and trained. Weekly review meetings are conducted to resolve ambiguous cases collaboratively and improve label alignment over time.
 
 #### 💬 Examples of Ambiguous Cases
 
@@ -114,9 +114,9 @@ Though self-deprecating, the humor lies in the reveal, not in irony. Annotators 
 
 #### 🛠️ 2.2.2 Annotation Tools
 
-Unlike prior work that performs segmentation and annotation across an entire corpus, our **sarcasm-first strategy** prioritizes sarcastic utterances. Each sarcastic clip is paired with a nearby non-sarcastic segment to ensure label and speaker balance.
+Unlike prior work that performs segmentation and annotation across an entire corpus, the applied **sarcasm-first strategy** prioritizes sarcastic utterances. Each sarcastic clip is paired with a nearby non-sarcastic segment to ensure label and speaker balance.
 
-We used [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) to perform segmentation and annotation simultaneously.
+The tool used [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) to perform segmentation and annotation simultaneously.
 
 📄 **Download annotation instruction document:**  
 [English](https://github.com/x-y-g/MCSD/blob/main/annotation_guideline_EN.pdf) | [Chinese](https://github.com/x-y-g/MCSD/blob/main/annotation_guidlines_CN.pdf)
@@ -125,7 +125,7 @@ We used [LosslessCut](https://github.com/mifi/lossless-cut?tab=readme-ov-file) t
 
 ### **2.3 Inter-Annotator Agreement (IAA)**
 
-To assess annotation reliability, we used a **subset re-annotation strategy** and calculated agreement using Fleiss' Kappa.
+To assess annotation reliability, a **subset re-annotation strategy** is used, and calculated agreement using Fleiss' Kappa.
 
 Process overview:
 1. Randomly sample 10–20% of each annotator’s labeled data (balanced across sarcastic and non-sarcastic classes).
@@ -143,9 +143,9 @@ Process overview:
 
 ## 3. Ethical Considerations
 
-Ensuring ethical practices in data collection, annotation, and usage is crucial for our dataset. The following ethical guidelines were observed during the creation of this dataset:
+Ensuring ethical practices in data collection, annotation, and usage is crucial for this dataset. The following ethical guidelines were observed during the creation of this dataset:
 
-- **Fair use**: We ensure compliance with fair use guidelines for YouTube data in research. We have joint the [YouTube Researcher Program](https://research.youtube/) and are eligible to use YouTube data in research.
+- **Fair use**: To ensure compliance with fair use guidelines for YouTube data in research. This project has joint the [YouTube Researcher Program](https://research.youtube/) and are eligible to use YouTube data in research.
 
 - **Ethical approval**: The research and dataset creation process have been reviewed and approved by the institution ethical committee to ensure compliance with established ethical regulations.
 <br><br> 
