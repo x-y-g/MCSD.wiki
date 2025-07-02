@@ -1,10 +1,10 @@
 
 # Multimodal Chinese Sarcasm Dataset (MCSD 1.0) 😜
+📌 **DOI:** [10.34894/A0NLTQ](https://doi.org/10.34894/A0NLTQ)
 
-We introduce MCSD, containing 10.57 hours of video (aligned with post-edited error-free transcriptions). The dataset achieved a Fleiss’ kappa of 0.74 (unweighted) and 0.79 (annotation certainty-weighted). Validation using a SVM achieves a 76.64% F1-score. Our standardized annotation pipeline can be used to replicate the dataset curation in other languages (see `Section 2.2 Annotation process` below).🤖💡
+This repository introduces MCSD, containing 10.57 hours of video (aligned with post-edited error-free transcriptions). The dataset achieved a Fleiss’ kappa of 0.74 (unweighted) and 0.79 (annotation certainty-weighted). Validation using a SVM achieves a 76.64% F1-score. The standardized annotation pipeline can be used to replicate the dataset curation in other languages (see `Section 2.2 Annotation process` below).🤖💡
 
 <img src="https://github.com/x-y-g/MCSD/blob/main/image_sar.png" width="576" height="384"/>
-
 <br><br> 
 
 ## 1. Dataset Overview 🧐
@@ -13,8 +13,6 @@ The dataset contains:
 - **10.57 hours** ⏳ of stand-up comedy videos in Mandarin Chinese 🇨🇳🗣️.
 - Multimodal data 🎥, including: **video**🎬, **audio** 🔊, and **text✏️** and the aligned transcriptions.
 - A balanced set of **sarcasm and non-sarcasm** instances.
-
-
 <br><br> 
 
 ### 1.1 Data Statistics 
@@ -27,7 +25,6 @@ The dataset contains:
 | **Total video segments** | 2705         |
 | **No. of sarcasm**       | 1350         |
 | **No. of non-sarcasm**   | 1355         |
- 
 <br><br> 
 
 Comparison with existing publicly available multimodal sarcasm detection datasets:
@@ -40,14 +37,14 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 | [MUStARD++](https://github.com/cfiltnlp/MUStARD_Plus_Plus) (Ray et al., 2022)      | 2022 | MUStARD, MELD                                                  | English      | T, A, V      | Sarcasm, sarcasm sub-types, sentiment, emotion, valence/arousal                       | 7.36 h                                              | 0.595, Cohen’s Kappa          |
 | [MaSaC](https://github.com/LCS2-IIITD/MSH-COMICS) (Bedi et al., 2023)         | 2023 | TV series (Sarabhai vs. Sarabhai)                              | Hindi-English| T, A, V      | Sarcasm, non-sarcasm, humorous, non-humorous                                           | 15,576 samples                                       | 0.681, Cohen’s Kappa          |
 | **MCSD**         | **2025** |  **Talk Show Gala (脱口秀大会)**                              | **Mandarin Chinese**| **T, A, V**      | **Sarcasm, non-sarcasm**                                           | **10.57 h**                                       | **0.74 (unweighted) and 0.79 (certainty-weighted), Fleiss’ kappa**       |
-
 <br><br> 
 
 ### 1.2 Key Features:
 
 - **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm.
-
+![n example of sarcasm expressed through multimodal cues. The blue lines superimposed on spectrogram indicate pitch; yellow lines indicate intensity (dB).](https://github.com/x-y-g/MCSD/blob/main/multimodal_example.png)
 ***
+
 
 - **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. 
 ***
