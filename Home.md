@@ -42,16 +42,17 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 ### 1.2 Key Features:
 
 - **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm.
-<img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_example.png" alt="An example of sarcasm expressed through multimodal cues." width="300"/>
-***
-
+Below is an example of sarcasm expressed through multimodal cues.
+<img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_example.png" width="360"/>
+<br>
 
 - **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. 
-***
+<img src="https://github.com/x-y-g/MCSD/blob/main/context.png" width="400"/>
+<br>
 
 - **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles.
-
-
+Utterance distribution for the top 10 speakers. Overall, 139 speakers are included, each contributing a balanced number of sarcastic and non-sarcastic instances.
+<img src="https://github.com/x-y-g/MCSD/blob/main/speaker_example.png" width="360"/>
 
 <br><br> 
 
