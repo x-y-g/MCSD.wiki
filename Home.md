@@ -1,5 +1,5 @@
 
-# Multimodal Chinese Sarcasm Dataset (MCSD 1.0) 😜
+# Multimodal Chinese Sarcasm Dataset (MCSD 1.0)
 📌 **DOI:** [10.34894/A0NLTQ](https://doi.org/10.34894/A0NLTQ)
 
 This repository introduces MCSD, containing 10.57 hours of video (aligned with post-edited error-free transcriptions). The dataset achieved a Fleiss’ kappa of 0.74 (unweighted) and 0.79 (annotation certainty-weighted). Validation using a SVM achieves a 76.64% F1-score. The standardized annotation pipeline can be used to replicate the dataset curation in other languages (see `Section 2.2 Annotation process` below).🤖💡
@@ -42,18 +42,17 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 ### 1.2 Key Features:
 
 - **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm.
-Below is an example of sarcasm expressed through multimodal cues.
+Below is an example of sarcasm expressed through multimodal cues.<br>
 <img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_example.png" width="360"/>
 <br>
 
-- **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm. 
+- **Contextual Dependency**: Each video includes this context which is essential to comprehend sarcasm.<br>
 <img src="https://github.com/x-y-g/MCSD/blob/main/context.png" width="400"/>
 <br>
 
 - **Diverse Speakers**: Features **139 speakers** with different comedic and speaking styles.
-Utterance distribution for the top 10 speakers. Overall, 139 speakers are included, each contributing a balanced number of sarcastic and non-sarcastic instances.
+Utterance distribution for the top 10 speakers. Overall, 139 speakers are included, each contributing a balanced number of sarcastic and non-sarcastic instances.<br>
 <img src="https://github.com/x-y-g/MCSD/blob/main/speaker_example.png" width="360"/>
-
 <br><br> 
 
 ## Data Curation Pipeline 🛠️
@@ -170,13 +169,12 @@ No additional restrictions — You may not apply legal terms or technological me
 Full license available at: https://creativecommons.org/licenses/by-sa/4.0/legalcode
 <br><br> 
 
-## Citation
+## 📚 Citation 
+### Related Paper
+X. Gao, B. X. Wang, M. Zhang, S. Huang, Z. Li, S. Nayak, and M. Coler, “A Multimodal Chinese Dataset for Cross-lingual Sarcasm Detection,” in Proc. Interspeech 2025, Rotterdam, The Netherlands, Aug. 17–21, 2025 (in press).
 
-Gao, Xiyuan, Bruce Xiao Wang, Meiling Zhang, Shuming Huang, Zhu Li, Shekhar Nayak, and Matt Coler.
-MCSD 1.0 - Multimodal Chinese Sarcasm Dataset.
-DataverseNL, 2025. DRAFT VERSION.
-https://doi.org/10.34894/A0NLTQ
-
+### Dataset
+Gao, Xiyuan; Bruce Xiao Wang; Meiling Zhang; Shuming Huang; Zhu Li; Shekhar Nayak; Matt Coler, 2025, "MCSD 1.0 - Multimodal Chinese Sarcasm Dataset", https://doi.org/10.34894/A0NLTQ, DataverseNL, V1
 
 
 
