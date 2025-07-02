@@ -42,7 +42,7 @@ Comparison with existing publicly available multimodal sarcasm detection dataset
 ### 1.2 Key Features:
 
 - **Multimodal Complexity**: Combines spoken words with nonverbal cues (e.g., facial expressions, body language, prosody) to capture sarcasm.
-![n example of sarcasm expressed through multimodal cues. The blue lines superimposed on spectrogram indicate pitch; yellow lines indicate intensity (dB).](https://github.com/x-y-g/MCSD/blob/main/multimodal_example.png)
+<img src="https://github.com/x-y-g/MCSD/blob/main/multimodal_example.png" alt="An example of sarcasm expressed through multimodal cues." width="300"/>
 ***
 
 
