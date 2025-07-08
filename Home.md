@@ -172,7 +172,7 @@ No additional restrictions — You may not apply legal terms or technological me
 X. Gao, B. X. Wang, M. Zhang, S. Huang, Z. Li, S. Nayak, and M. Coler, “A Multimodal Chinese Dataset for Cross-lingual Sarcasm Detection,” in Proc. Interspeech 2025, Rotterdam, The Netherlands, Aug. 17–21, 2025 (in press).
 
 ### Dataset
-Gao, Xiyuan; Bruce Xiao Wang; Meiling Zhang; Shuming Huang; Zhu Li; Shekhar Nayak; Matt Coler, 2025, "MCSD 1.0 - Multimodal Chinese Sarcasm Dataset", https://doi.org/10.34894/A0NLTQ, DataverseNL, V1
+Gao, Xiyuan; Bruce Xiao Wang; Meiling Zhang; Shuming Huang; Zhu Li; Shekhar Nayak; Matt Coler, 2025, "MCSD 1.0 - Multimodal Chinese Sarcasm Dataset", https://doi.org/10.34894/A0NLTQ, DataverseNL
 
 
 
